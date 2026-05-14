@@ -1,0 +1,49 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Submit Feedback</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Feedback Hub</div>
+            <ul class="nav-links">
+                <li><a href="index.html"  >Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="submitfeedback.html">Submit Feedback</a></li>
+                <li><a href="suggestions.html">Suggestions</a></li>
+                  <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Submit Feedback -->
+    <section id="submitfeedback" class="submitfeedback">
+        <h2>Submit Your Feedback</h2>
+        <form class="feedback-form">
+            <input type="text" placeholder="Your Name (Optional for Anonymous)">
+            
+            <select>
+                <option>Select Category</option>
+                <option>Classroom</option>
+                <option>Teacher</option>
+                <option>Facilities</option>
+                <option>School Events</option>
+            </select>
+
+            <textarea placeholder="Write your feedback or suggestion here..." required></textarea>
+
+            <label class="checkbox">
+                <input type="checkbox"> Submit Anonymously
+            </label>
+
+            <button type="submit">Send Feedback</button>
+        </form>
+    </section>
+    </body>
+</html>
